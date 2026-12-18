@@ -35,7 +35,7 @@ Each frame is shrunk to a preview and compared with the last frame that was kept
 Needs `ffmpeg` on PATH.
 
 ```
-cargo install --path .
+cargo install vdiff
 ```
 
 The library (`vdiff::Collector`, `vdiff::write_sheet`) takes decoded RGB frames and needs no ffmpeg.
