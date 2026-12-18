@@ -1,0 +1,15 @@
+[package]
+name = "vdiff"
+version = "0.1.0"
+edition = "2021"
+description = "A video diffed against itself: a contact sheet of the frames where the picture changed, each labelled with its time and its changed regions outlined. Reads any recording ffmpeg can decode."
+# The selection and region code is ported from agent-browser (Apache-2.0,
+# licenses/agent-browser-Apache-2.0.txt); the rest is MIT.
+license = "MIT AND Apache-2.0"
+readme = "README.md"
+repository = "https://github.com/oneilltomhq/vdiff"
+keywords = ["video", "diff", "contact-sheet", "screen-recording", "ffmpeg"]
+categories = ["command-line-utilities", "multimedia::video"]
+
+[dependencies]
+png = "0.18"

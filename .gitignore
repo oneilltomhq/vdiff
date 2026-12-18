@@ -1,0 +1,5 @@
+target/
+*.swp
+# A Claude Code session's own settings and state.
+.claude/*
+!.claude/skills/
